@@ -1,0 +1,33 @@
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+
+added 548 packages, and audited 549 packages in 12s
+
+127 packages are looking for funding
+  run `npm fund` for details
+
+18 vulnerabilities (2 low, 12 moderate, 4 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+
+> build
+> vite build
+
+vite v7.3.2 building client environment for production...
+transforming...
+✓ 2563 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                      0.51 kB │ gzip:   0.33 kB
+dist/assets/logo-B_aTZQpR.png       97.74 kB
+dist/assets/styles-Csa1bUjC.css     82.17 kB │ gzip:  13.48 kB
+dist/assets/index-COeUP-S0.js    1,059.66 kB │ gzip: 301.90 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 6.48s
